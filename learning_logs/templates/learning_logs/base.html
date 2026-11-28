@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>{% block title %}Learning Log{% endblock %}</title>
+
+   <!-- THIS IS THE CRUCIAL LINE -->
+   <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+   <nav>
+      <a href="{% url 'learning_logs:index' %}" class="brand">📓 Learning Log</a>
+
+      <ul class="nav-links">
+         <li><a href="{% url 'learning_logs:topics' %}">Topics</a></li>
+      </ul>
+
+      <ul class="nav-auth">
+         {% if user.is_authenticated %}
+         <li class="nav-user">
+            <span class="avatar" aria-hidden="true">{{ user.username|first|upper }}</span>
+            <span class="username">{{ user.username }}</span>
+         </li>
+         <li>
+            <form method="post" action="{% url 'logout' %}" class="logout-form">
+               {% csrf_token %}
+               <button type="submit" class="button ghost small">Log out</button>
+            </form>
+         </li>
+         {% else %}
+         <li><a href="{% url 'login' %}" class="button small">Log in</a></li>
+         {% endif %}
+      </ul>
+   </nav>
+
+   <main>
+      {% block content %}{% endblock content %}
+   </main>
+
+   <footer>
+      <p>© {% now "Y" %} Learning Log — notes to my future self.</p>
+   </footer>
+   </body>
+   
+   </html>

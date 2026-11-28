@@ -27,22 +27,33 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+ # where to go after login
+LOGIN_REDIRECT_URL  = 'learning_logs:index' 
+# where to go after logout 
+LOGOUT_REDIRECT_URL = 'learning_logs:index'
+
+# settings.py
+STATIC_URL = '/static/'
+
+# Make sure this exists!
+STATICFILES_DIRS = [
+    BASE_DIR / "learning_logs" / "static",
+]
 
 # Application definition
 
 INSTALLED_APPS = [
-    #my apps
-    'learning_logs.apps.LearningLogsConfig',
-    'goals.apps.GoalsConfig',
-    'sparks.apps.SparksConfig',
-
-    
+      
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+     #my apps
+      'learning_logs.apps.LearningLogsConfig',
+      'goals.apps.GoalsConfig',
 ]
 
 MIDDLEWARE = [

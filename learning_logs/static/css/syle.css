@@ -1,0 +1,495 @@
+/* ============================================
+   Learning Log — Custom Stylesheet
+   Aesthetic: warm paper / journal / soft ink
+   ============================================ */
+
+/* ---------- Design Tokens ---------- */
+:root {
+    /* Palette */
+    --paper: #faf7f2;
+    /* warm off-white background */
+    --paper-edge: #efe9df;
+    /* subtle card edges */
+    --ink: #2b2a28;
+    /* near-black text */
+    --ink-soft: #5c574f;
+    /* secondary text */
+    --accent: #c96b4a;
+    /* terracotta — links, buttons */
+    --accent-dark: #a8542f;
+    /* hover state */
+    --accent-soft: #f3ded3;
+    /* highlight background */
+    --rule: #e2dacf;
+    /* hairline dividers */
+    --highlight: #f7e9a0;
+    /* highlighter yellow */
+
+    /* Type */
+    --font-body: 'Georgia', 'Times New Roman', serif;
+    --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    /* Spacing & shape */
+    --radius: 10px;
+    --shadow-sm: 0 1px 2px rgba(43, 42, 40, 0.06);
+    --shadow-md: 0 4px 14px rgba(43, 42, 40, 0.08);
+    --max-width: 880px;
+}
+
+/* ---------- Reset & Base ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 17px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    line-height: 1.65;
+    color: var(--ink);
+    background-color: var(--paper);
+    /* Faint notebook ruling */
+    background-image:
+        linear-gradient(var(--paper) 0%, var(--paper) 100%),
+        repeating-linear-gradient(transparent 0,
+            transparent 31px,
+            rgba(200, 190, 170, 0.18) 31px,
+            rgba(200, 190, 170, 0.18) 32px);
+    background-blend-mode: overlay;
+    min-height: 100vh;
+}
+
+/* ---------- Typography ---------- */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-ui);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+h1 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 0.4rem;
+    display: inline-block;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+a:hover {
+    color: var(--accent-dark);
+    border-bottom-color: currentColor;
+}
+
+/* Inline "highlight" effect */
+mark {
+    background: linear-gradient(transparent 55%, var(--highlight) 55%);
+    color: inherit;
+    padding: 0 2px;
+}
+
+small,
+.muted {
+    color: var(--ink-soft);
+}
+
+/* ---------- Navigation ---------- */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0.85rem 1.5rem;
+    background: rgba(250, 247, 242, 0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--font-ui);
+    font-size: 0.95rem;
+}
+
+nav a {
+    color: var(--ink);
+    font-weight: 500;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    border-bottom-color: transparent;
+}
+
+/* If your nav uses a <ul> */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+/* ---------- Layout ---------- */
+main {
+    max-width: var(--max-width);
+    margin: 2.5rem auto;
+    padding: 2.25rem 2.5rem;
+    background: var(--paper);
+    border: 1px solid var(--paper-edge);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+}
+
+/* ---------- Buttons & Forms ---------- */
+button,
+.button,
+input[type="submit"] {
+    font-family: var(--font-ui);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--accent);
+    border: none;
+    border-radius: var(--radius);
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.08s ease;
+}
+
+button:hover,
+.button:hover,
+input[type="submit"]:hover {
+    background: var(--accent-dark);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Secondary / ghost buttons */
+.button.secondary,
+button.secondary {
+    background: transparent;
+    color: var(--accent);
+    border: 1.5px solid var(--accent);
+}
+
+.button.secondary:hover,
+button.secondary:hover {
+    background: var(--accent-soft);
+}
+
+/* Inputs & textareas */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: #fffdf9;
+    color: var(--ink);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(201, 107, 74, 0.18);
+}
+
+label {
+    display: block;
+    font-family: var(--font-ui);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-soft);
+    margin-bottom: 0.35rem;
+}
+
+/* ---------- Lists (topics, entries) ---------- */
+ul.topics,
+ul.entries {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+ul.topics li,
+ul.entries li {
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    margin-bottom: 0.6rem;
+    background: #fffdf9;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+ul.topics li:hover,
+ul.entries li:hover {
+    transform: translateX(3px);
+    box-shadow: var(--shadow-sm);
+    border-color: var(--accent-soft);
+}
+
+/* ---------- Footer ---------- */
+footer {
+    max-width: var(--max-width);
+    margin: 0 auto 2rem;
+    padding: 1.25rem 2.5rem;
+    text-align: center;
+    font-family: var(--font-ui);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    border-top: 1px dashed var(--rule);
+}
+
+/* ---------- Utility ---------- */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-1 {
+    margin-top: 1rem;
+}
+
+.mt-2 {
+    margin-top: 2rem;
+}
+
+.mb-1 {
+    margin-bottom: 1rem;
+}
+
+.mb-2 {
+    margin-bottom: 2rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+    html {
+        font-size: 16px;
+    }
+
+    main {
+        margin: 1rem;
+        padding: 1.25rem 1.25rem;
+        border-radius: 8px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    nav {
+        padding: 0.7rem 1rem;
+    }
+}
+
+/* ---------- Print (nice touch for notes) ---------- */
+@media print {
+
+    nav,
+    footer,
+    button,
+    .button {
+        display: none;
+    }
+
+    body {
+        background: #fff;
+    }
+
+    main {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+    }
+}
+
+/* ============================================
+   Navbar — brand, links, auth section
+   ============================================ */
+
+nav .brand {
+    font-family: var(--font-ui);
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+    border-bottom: none;
+}
+
+nav .brand:hover {
+    background: transparent;
+    color: var(--accent-dark);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav .nav-links,
+nav .nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Push auth section to the right */
+nav .nav-auth {
+    margin-left: auto;
+}
+
+/* Auth links styled as pill buttons */
+nav .nav-auth a.button,
+nav .nav-auth button.button {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45rem 0.95rem;
+    font-size: 0.88rem;
+    border-radius: 999px;
+    /* pill shape */
+    line-height: 1.2;
+}
+
+/* Ghost variant (outline) */
+.button.ghost {
+    background: transparent;
+    color: var(--accent);
+    border: 1.5px solid var(--accent);
+}
+
+.button.ghost:hover {
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    transform: translateY(-1px);
+}
+
+.button.small {
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+}
+
+/* Logout form — inline, no default spacing */
+.logout-form {
+    margin: 0;
+    display: inline;
+}
+
+/* Logged-in user chip */
+nav .nav-user {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem 0.25rem 0.3rem;
+    background: var(--accent-soft);
+    border-radius: 999px;
+    font-family: var(--font-ui);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    max-width: 180px;
+}
+
+/* Round avatar with initials */
+.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* Truncate long usernames */
+.username {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Mobile: wrap auth row cleanly */
+@media (max-width: 640px) {
+    nav {
+        gap: 0.5rem;
+    }
+
+    nav .nav-auth {
+        gap: 0.35rem;
+    }
+
+    nav .nav-user .username {
+        display: none;
+    }
+
+    /* just show avatar on phone */
+}
+
+/* ---------- Form error / alert messages ---------- */
+.form-error {
+    color: var(--accent-dark);
+    font-weight: 600;
+    padding: 0.65rem 0.9rem;
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent-dark);
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
