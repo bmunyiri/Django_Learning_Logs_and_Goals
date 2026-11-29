@@ -71,6 +71,7 @@ Click on a topic to view its entries, then add a new entry describing what you l
 
 Edit existing entries anytime from the topic page.
 
+```
 🗂️ Project Structure
 text
 learning-log/
@@ -88,6 +89,8 @@ learning-log/
     ├── forms.py
     └── templates/
 Adjust the app names above if yours differ (e.g., learning_logs vs another name).
+```
+
 
 📚 What I Learned
 Setting up a Django project and app
