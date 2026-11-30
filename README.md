@@ -26,9 +26,6 @@ Here are some screenshots of the application in action:
 ### Topics List
 ![Topics List](screenshots/topics_page.png)
 
-### Adding a New Topic
-![New Entry Form](screenshots/new-entry-form.png)
-
 ### Add a New Entry or Edit
 ![Topics List](screenshots/topics_index1_page.png)
 
