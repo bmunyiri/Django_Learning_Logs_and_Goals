@@ -11,6 +11,30 @@ Once logged in, a user can create topics they're interested in, add journal entr
 This is a beginner Django project built while learning the framework 
 — it focuses on core concepts like models, views, templates, user authentication, and forms.
 
+## 📸 Screenshots
+
+Here are some screenshots of the application in action:
+
+### Home Page
+![Home Page](screenshots/## 📸 Screenshots
+
+Here are some screenshots of the application in action:
+
+### Home Page
+![Home Page](screenshots/root_index_page.png)
+
+### Topics List
+![Topics List](screenshots/topics_page.png)
+
+### Adding a New Entry
+![New Entry Form](screenshots/new-entry-form.png).png)
+
+### Topics List
+![Topics List](screenshots/topics_index1_page.png)
+
+### Edit Entry
+![New Entry Form](screenshots/topics_edit_entry_page.png)
+
 ## ✨ Features
 
 - User registration and login/logout
