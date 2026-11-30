@@ -34,9 +34,11 @@ This is a beginner Django project built while learning the framework
 - Python 3.10+
 - pip
 - Git
-
+- 
+```
 git clone https://github.com/bmunyiri/Django_Learning_Logs_and_Goals.git
 cd Django_Learning_Logs_and_Goals
+```
 
 2. **Create and activate a virtual environment**
    python -m venv venv
