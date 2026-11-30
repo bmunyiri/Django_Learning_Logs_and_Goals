@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Learning Log{% endblock %}</title>
+
+    <!-- THIS IS THE CRUCIAL LINE -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <main>
+        {% block content %}{% endblock content %}
+    </main>
+    <footer>
+        <p>© {% now "Y" %} Learning Log — notes to my future self.</p>
+    </footer>
+</body>
+
+</html>
