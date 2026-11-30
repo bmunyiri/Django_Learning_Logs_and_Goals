@@ -11,6 +11,30 @@ Once logged in, a user can create topics they're interested in, add journal entr
 This is a beginner Django project built while learning the framework 
 — it focuses on core concepts like models, views, templates, user authentication, and forms.
 
+## 📸 Screenshots
+
+Here are some screenshots of the application in action:
+
+### Home Page
+![Home Page](screenshots/## 📸 Screenshots
+
+Here are some screenshots of the application in action:
+
+### Home Page
+![Home Page](screenshots/root_index_page.png)
+
+### Topics List
+![Topics List](screenshots/topics_page.png)
+
+### Adding a New Entry
+![New Entry Form](screenshots/new-entry-form.png).png)
+
+### Topics List
+![Topics List](screenshots/topics_index1_page.png)
+
+### Edit Entry
+![New Entry Form](screenshots/topics_edit_entry_page.png)
+
 ## ✨ Features
 
 - User registration and login/logout
@@ -34,14 +58,11 @@ This is a beginner Django project built while learning the framework
 - Python 3.10+
 - pip
 - Git
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/bmunyiri/learning-log.git
-   cd learning-log
-
+- 
+```
+git clone https://github.com/bmunyiri/Django_Learning_Logs_and_Goals.git
+cd Django_Learning_Logs_and_Goals
+```
 
 2. **Create and activate a virtual environment**
    python -m venv venv
@@ -73,24 +94,20 @@ Edit existing entries anytime from the topic page.
 
 ```
 🗂️ Project Structure
-text
-learning-log/
+Django_Learning_Logs_and_Goals/
 ├── manage.py
-├── requirements.txt
 ├── .gitignore
-├── learning_log/          # project settings
-│   ├── settings.py
+├── README.md
+├── LICENSE
+├── goals/                 # App/Directory for goals
+├── learning_logs/         # Main app (Topic, Entry)
+│   ├── models.py
+│   ├── views.py
 │   ├── urls.py
-│   └── wsgi.py
-└── learning_logs/         # main app
-    ├── models.py          # Topic, Entry
-    ├── views.py
-    ├── urls.py
-    ├── forms.py
-    └── templates/
-Adjust the app names above if yours differ (e.g., learning_logs vs another name).
+│   ├── forms.py
+│   └── templates/
+└── ll_project/            # Django project settings (settings.py, urls.py, wsgi.py)
 ```
-
 
 📚 What I Learned
 Setting up a Django project and app
