@@ -29,7 +29,7 @@ Here are some screenshots of the application in action:
 ### Adding a New Topic
 ![New Entry Form](screenshots/new-entry-form.png)
 
-### Topics List
+### Add a New Entry or Edit
 ![Topics List](screenshots/topics_index1_page.png)
 
 ### Edit Entry
