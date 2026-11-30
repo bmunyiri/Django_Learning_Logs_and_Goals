@@ -35,13 +35,8 @@ This is a beginner Django project built while learning the framework
 - pip
 - Git
 
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/bmunyiri/learning-log.git
-   cd learning-log
-
+git clone https://github.com/bmunyiri/Django_Learning_Logs_and_Goals.git
+cd Django_Learning_Logs_and_Goals
 
 2. **Create and activate a virtual environment**
    python -m venv venv
@@ -73,24 +68,20 @@ Edit existing entries anytime from the topic page.
 
 ```
 🗂️ Project Structure
-text
-learning-log/
+Django_Learning_Logs_and_Goals/
 ├── manage.py
-├── requirements.txt
 ├── .gitignore
-├── learning_log/          # project settings
-│   ├── settings.py
+├── README.md
+├── LICENSE
+├── goals/                 # App/Directory for goals
+├── learning_logs/         # Main app (Topic, Entry)
+│   ├── models.py
+│   ├── views.py
 │   ├── urls.py
-│   └── wsgi.py
-└── learning_logs/         # main app
-    ├── models.py          # Topic, Entry
-    ├── views.py
-    ├── urls.py
-    ├── forms.py
-    └── templates/
-Adjust the app names above if yours differ (e.g., learning_logs vs another name).
+│   ├── forms.py
+│   └── templates/
+└── ll_project/            # Django project settings (settings.py, urls.py, wsgi.py)
 ```
-
 
 📚 What I Learned
 Setting up a Django project and app
