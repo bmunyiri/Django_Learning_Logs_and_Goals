@@ -13,10 +13,10 @@
 
 <body>
    <nav>
-      <a href="{% url 'learning_logs:index' %}" class="brand">📓 Learning Log</a>
+      <a href="{% url 'learning_logs:index' %}" class="brand">📓Learning Log</a>
 
       <ul class="nav-links">
-         <li><a href="{% url 'learning_logs:topics' %}">Topics</a></li>
+         <li><a href="{% url 'learning_logs:topics' %}"><h1>Topics</h1></a></li>
       </ul>
 
       <ul class="nav-auth">
@@ -32,6 +32,7 @@
             </form>
          </li>
          {% else %}
+         <a href="{% url 'accounts:register' %}">Register</a>
          <li><a href="{% url 'accounts:login' %}" class="button small">Log in</a></li>
          {% endif %}
       </ul>
@@ -39,6 +40,14 @@
 
    <main>
       {% block content %}{% endblock content %}
+      {% if user.is_authenticated %}
+      <hr>
+      <form method="post" action="{% url 'accounts:logout' %}" class="logout-form">
+         {% csrf_token %}
+         <button type="submit" class="button ghost small">Log out</button>
+      </form>
+    
+      {% endif %}
    </main>
 
    <footer>

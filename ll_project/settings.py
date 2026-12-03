@@ -29,6 +29,7 @@ ALLOWED_HOSTS = []
 
  # where to go after login
 LOGIN_REDIRECT_URL  = 'learning_logs:index' 
+LOGOUT_REDIRECT_URL = 'learning_logs:index'
 
 # settings.py
 STATIC_URL = '/static/'
