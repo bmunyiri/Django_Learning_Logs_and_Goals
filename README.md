@@ -30,8 +30,8 @@ Here are some screenshots of the application in action:
 ![New Entry Form](screenshots/topics_edit_entry_page.png)
 ### Login/Logout Pages
 ![Loggin/Loggout Form](screenshots/loggin_loggout.png)
-### Login/Logout Pages
-![Loggin/Loggout Form](screenshots/Registration_Form.png)
+### Registration_Form Pages
+![Registration_Form](screenshots/Registration_Form.png)
 
 ## ✨ Features
 
