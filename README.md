@@ -26,14 +26,12 @@ Here are some screenshots of the application in action:
 ### Topics List
 ![Topics List](screenshots/topics_page.png)
 
-### Adding a New Entry
-![New Entry Form](screenshots/new-entry-form.png).png)
-
-### Topics List
+### Add a New Entry or Edit
 ![Topics List](screenshots/topics_index1_page.png)
 
 ### Edit Entry
 ![New Entry Form](screenshots/topics_edit_entry_page.png)
+
 
 ## ✨ Features
 
