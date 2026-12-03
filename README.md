@@ -29,7 +29,7 @@ Here are some screenshots of the application in action:
 ### Edit Entry
 ![New Entry Form](screenshots/topics_edit_entry_page.png)
 ### Login/Logout Pages
-![oggin/Loggout Form](screenshots/loggin_loggout.png)
+![Loggin/Loggout Form](screenshots/loggin_loggout.png)
 
 
 ## ✨ Features
