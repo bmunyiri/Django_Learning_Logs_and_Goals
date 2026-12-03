@@ -29,8 +29,6 @@ ALLOWED_HOSTS = []
 
  # where to go after login
 LOGIN_REDIRECT_URL  = 'learning_logs:index' 
-# where to go after logout 
-LOGOUT_REDIRECT_URL = 'learning_logs:index'
 
 # settings.py
 STATIC_URL = '/static/'
@@ -54,6 +52,7 @@ INSTALLED_APPS = [
      #my apps
       'learning_logs.apps.LearningLogsConfig',
       'goals.apps.GoalsConfig',
+      'accounts.apps.AccountsConfig',   
 ]
 
 MIDDLEWARE = [

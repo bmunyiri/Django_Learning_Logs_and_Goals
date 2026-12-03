@@ -26,13 +26,13 @@
             <span class="username">{{ user.username }}</span>
          </li>
          <li>
-            <form method="post" action="{% url 'logout' %}" class="logout-form">
+            <form method="post" action="{% url 'accounts:logout' %}" class="logout-form">
                {% csrf_token %}
                <button type="submit" class="button ghost small">Log out</button>
             </form>
          </li>
          {% else %}
-         <li><a href="{% url 'login' %}" class="button small">Log in</a></li>
+         <li><a href="{% url 'accounts:login' %}" class="button small">Log in</a></li>
          {% endif %}
       </ul>
    </nav>
